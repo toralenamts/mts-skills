@@ -63,7 +63,7 @@ L'agent transformera automatiquement ces informations en newsletter utilisateur.
 
 ```bash
 cd /chemin/vers/votre-projet
-node ~/cursor-agent-release-notes/scripts/generate-release-notes.js 3.25.0 v3.24.0 --save
+npx ts-node ~/cursor-agent-release-notes/scripts/generate-release-notes.ts 3.25.0 v3.24.0
 ```
 
 Cela crée `RELEASE_NOTES_3.25.0.md` avec les commits techniques.
@@ -95,10 +95,10 @@ Transforme ce changelog en newsletter email HTML pour la version 3.25.0.
 
 ```bash
 # Depuis le dernier tag
-node scripts/generate-release-notes.js 3.25.0 --save
+npx ts-node scripts/generate-release-notes.ts 3.25.0
 
 # Depuis un tag spécifique
-node scripts/generate-release-notes.js 3.25.0 v3.24.3 --save
+npx ts-node scripts/generate-release-notes.ts 3.25.0 v3.24.3
 ```
 
 Cela crée `RELEASE_NOTES_3.25.0.md`
