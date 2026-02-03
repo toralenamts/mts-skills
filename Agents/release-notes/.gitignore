@@ -1,0 +1,31 @@
+# Cursor Agent Release Notes - .gitignore
+
+# Node modules (si le script est testé localement)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Generated release notes (exemples de test)
+RELEASE_*.md
+!scripts/README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
